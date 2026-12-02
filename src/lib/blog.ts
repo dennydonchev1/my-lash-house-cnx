@@ -69,6 +69,51 @@ export const PERSON_YING_SCHEMA = {
 // Single source of truth for all blog posts. Add new entries here.
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "y-lash-extensions-chiang-mai",
+    slugTh: "tor-khon-ta-kaen-y",
+    title: {
+      en: "Y Lash Extensions in Chiang Mai: What They Are, Price and Who They Suit (2026)",
+      th: "ต่อขนตาแกน Y คืออะไร ต่างจากคลาสสิกยังไง ราคาเท่าไหร่ (2026)",
+    },
+    metaTitle: {
+      en: "Y Lash Extensions Chiang Mai (2026 Guide, ฿590) | My Lash House",
+      th: "ต่อขนตาแกน Y คืออะไร ราคา เหมาะกับใคร | My Lash House",
+    },
+    category: { en: "Style Guide", th: "คู่มือทรงขนตา" },
+    dek: {
+      en: "One extension per lash with a split, Y-shaped tip: fuller than classic, softer than volume, ฿590 a set.",
+      th: "ขนตาปลายแยกเป็นตัว Y ต่อเส้นต่อเส้นแต่ดูเต็มกว่าคลาสสิก นุ่มกว่าวอลลุ่ม เซตละ ฿590",
+    },
+    description: {
+      en: "Y lash extensions in Chiang Mai: what Y lashes are, how they compare to classic and volume, who they suit, and the price (฿590 at My Lash House).",
+      th: "ต่อขนตาแกน Y คืออะไร ต่างจากคลาสสิกและวอลลุ่มยังไง เหมาะกับใคร อยู่ได้นานไหม ที่ My Lash House เซตละ ฿590",
+    },
+    publishedAt: "2026-12-02",
+    updatedAt: "2026-12-02",
+    author: "Ying",
+    heroImage: "/images/blog/y-lash-extensions-close-up-my-lash-house.webp",
+    heroImageAlt: {
+      en: "Y lash extensions close-up, real work by Ying at My Lash House Chiang Mai",
+      th: "ต่อขนตาแกน Y ภาพใกล้ ผลงานครูหญิง My Lash House เชียงใหม่",
+    },
+    readingMinutes: 4,
+    tags: ["y lash extensions", "y lashes", "ต่อขนตาแกน y", "ต่อขนตาตัว y", "ขนตาแกน y", "chiang mai"],
+    faq: {
+      en: [
+        { q: "What are Y lashes?", a: "Extensions shaped like the letter Y: one base that splits into two fine tips. Each natural lash gets one extension, like classic, but the split tip makes the lash line look fuller." },
+        { q: "How much are Y lashes in Chiang Mai?", a: "At My Lash House a full set of Y lashes is ฿590. Color lashes are +฿150 to ฿300 and lower lashes are included in the set price, just ask." },
+        { q: "Y lashes or classic: which should I pick?", a: "Classic if you want a clean, mascara-like look. Y lashes if you want a little more fullness and texture for the same price. Both are ฿590 at My Lash House." },
+        { q: "Are Y lashes and YY lashes the same?", a: "Studios use the names differently. The set on our menu is Y lashes. Send a photo of the look you want on WhatsApp or Instagram and Ying will tell you whether it is the set you are after." },
+      ],
+      th: [
+        { q: "ต่อขนตาแกน Y คืออะไร", a: "คือขนตาที่ปลายแยกเป็นสองแฉกเหมือนตัว Y ต่อหนึ่งเส้นบนขนตาจริงหนึ่งเส้นเหมือนคลาสสิก แต่ปลายที่แยกทำให้ขนตาดูเต็มขึ้น" },
+        { q: "ต่อขนตาแกน Y ราคาเท่าไหร่", a: "ที่ My Lash House เซตเต็ม ฿590 เพิ่มขนตาสี +฿150 ถึง ฿300 ต่อขนตาล่างรวมในราคาเซต บอกครูหญิงได้เลย" },
+        { q: "ต่อขนตาตัว Y กับคลาสสิก ต่างกันยังไง", a: "คลาสสิกเรียบ คม เหมือนปัดมาสคาร่า แกน Y เต็มขึ้นและมีเท็กซ์เจอร์มากกว่าในราคาเท่ากัน ที่ My Lash House ทั้งคู่เซตละ ฿590" },
+        { q: "ต่อขนตา YY กับแกน Y เหมือนกันไหม", a: "แต่ละร้านเรียกต่างกัน เมนูของร้านเราคือแกน Y ส่งรูปลุคที่อยากได้มาทางไอจีหรือ WhatsApp ครูหญิงบอกได้เลยว่าใช่เซตที่ต้องการไหม" },
+      ],
+    },
+  },
+  {
     slug: "lower-lash-extensions-chiang-mai",
     slugTh: "tor-khon-ta-lang",
     title: {
