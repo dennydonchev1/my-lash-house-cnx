@@ -12,7 +12,7 @@ Lash extensions in Chiang Mai range from a few hundred baht to well over a thous
 
 ## Lash extension prices at My Lash House (full 2026 menu)
 
-Every price below is for a full set. No hidden fees.
+Every price below is for a full set. No hidden fees. [Y lashes](/blog/y-lash-extensions-chiang-mai) are on the menu too, at ฿590 a set.
 
 [[STYLE_CARDS]]
 
@@ -83,4 +83,4 @@ The Thai-language version of this guide is at [/th/blog/tor-khon-ta-raka-tao-rai
 
 **Ying** is a certified lash artist with 7+ years of experience and the founder of My Lash House, a private one-on-one lash studio in San Klang, Chiang Mai. She trained in classic, hybrid, volume, and mega-volume extension techniques and works exclusively with 100% handmade fans.
 
-My Lash House holds a 5.0 rating across 22 Google reviews and offers a published 3-day retouch guarantee. The studio is open 7 days a week, 10:00 to 19:00, works by appointment only, and supports both English and Thai across all booking channels.
+My Lash House holds a 5.0 rating across 23 Google reviews and offers a published 3-day retouch guarantee. The studio is open 7 days a week, 10:00 to 19:00, works by appointment only, and supports both English and Thai across all booking channels.
