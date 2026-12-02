@@ -67,6 +67,9 @@ export const PERSON_YING_SCHEMA = {
 // snippet with "Review has multiple aggregate ratings".
 
 // Single source of truth for all blog posts. Add new entries here.
+// Newest posts first. Deploy note (2026-12-02): merging two PRs a minute apart let
+// Railway finish the older deploy last and roll the site back; merge one PR, wait
+// until it is live, then merge the next.
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: "y-lash-extensions-chiang-mai",
