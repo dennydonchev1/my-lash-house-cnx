@@ -128,8 +128,8 @@ export const ABOUT_PAGE: Record<Lang, AboutContent> = {
       photos: [
         {
           src: "/images/blog/y-lash-extensions-close-up-my-lash-house.webp",
-          alt: "Close-up of a Y lash (YY) extension set by My Lash House Chiang Mai",
-          caption: "Y lashes (YY), real work by Ying",
+          alt: "Close-up of a Y lash extension set by My Lash House Chiang Mai",
+          caption: "Y lashes, real work by Ying",
         },
         {
           src: "/images/about/my-lash-house-lash-extension-portfolio.webp",
@@ -243,8 +243,8 @@ export const ABOUT_PAGE: Record<Lang, AboutContent> = {
       photos: [
         {
           src: "/images/blog/y-lash-extensions-close-up-my-lash-house.webp",
-          alt: "ต่อขนตาแกน Y (YY) ภาพใกล้ ผลงาน My Lash House เชียงใหม่",
-          caption: "ขนตาแกน Y (YY) ผลงานครูหญิง",
+          alt: "ต่อขนตาแกน Y ภาพใกล้ ผลงาน My Lash House เชียงใหม่",
+          caption: "ขนตาแกน Y ผลงานครูหญิง",
         },
         {
           src: "/images/about/my-lash-house-lash-extension-portfolio.webp",

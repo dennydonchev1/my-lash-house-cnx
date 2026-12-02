@@ -154,7 +154,7 @@ For clients who want to compare studios before risking a first appointment elsew
 
 A lash lift is a separate service. It uses a chemical solution to curl the natural lashes upward, with no extensions involved. A lift typically lasts **6–8 weeks**, longer than a single extension set but shorter than a fully maintained extension cycle. There's no infill for a lift: when the curl drops, the next lift appointment is a fresh treatment. My Lash House offers [lash lifting](/services/lash-lifting) within the same ฿590 to ฿1,590 menu range. The 3-day retouch guarantee doesn't apply to lifts (the chemistry is different and the failure mode is different).
 
-For the lift process, options and aftercare, see the [lash lift in Chiang Mai page](/services/lash-lifting). To compare where else to get one in the city, see the [Best Lash Extensions in Chiang Mai guide](/blog/best-lash-extensions-chiang-mai).
+Lash lifts are coming soon at My Lash House. For the process, options and aftercare, see the [lash lift in Chiang Mai page](/services/lash-lifting). To compare where else to get one in the city, see the [Best Lash Extensions in Chiang Mai guide](/blog/best-lash-extensions-chiang-mai).
 
 ## How was this guide written?
 

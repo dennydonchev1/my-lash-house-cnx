@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://mylashhouse.com"),
   title: "Eyelash Extensions Chiang Mai · 100% Handmade · My Lash House",
   description:
-    "Eyelash extensions in Chiang Mai from ฿590: 100% handmade fans by a certified artist with 7+ years, a 3-day retouch guarantee, and lash lifts. Open daily.",
+    "Eyelash extensions in Chiang Mai from ฿590: 100% handmade fans by a certified artist with 7+ years, and a 3-day retouch guarantee. Open daily.",
   icons: {
     icon: [
       { url: "/favicon-16.png", sizes: "16x16", type: "image/png" },
