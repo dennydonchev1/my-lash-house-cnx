@@ -183,8 +183,8 @@ export const OTHER_SERVICES = [
     icon: "RefreshCw",
   },
   {
-    name: "Lash Lift & Tint",
-    thai: "ลิฟติ้งขนตา",
+    name: "Lash Lift & Tint (Coming Soon)",
+    thai: "ลิฟติ้งขนตา (เร็ว ๆ นี้)",
     href: "/services/lash-lifting",
     description:
       "Curl and tint your natural lashes for a low-maintenance, wide-eyed look.",
@@ -269,5 +269,5 @@ export const GALLERY_IMAGES = [
   { src: "/images/service-wispy.jpg", alt: "Wispy volume lash extensions" },
   { src: "/images/service-strip.jpg", alt: "Strip lash extensions" },
   { src: "/images/service-color.jpg", alt: "Color lash extensions accent" },
-  { src: "/images/blog/y-lash-extensions-close-up-my-lash-house.webp", alt: "Y lash (YY) extensions close-up by My Lash House Chiang Mai" },
+  { src: "/images/blog/y-lash-extensions-close-up-my-lash-house.webp", alt: "Y lash extensions close-up by My Lash House Chiang Mai" },
 ] as const;

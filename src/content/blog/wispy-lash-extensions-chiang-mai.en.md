@@ -26,7 +26,7 @@ Four styles on the studio menu deliver the look. They differ in density and fini
 
 ### Wispy Volume: the full wispy look
 
-The bestseller. Short and long lengths alternate for maximum dimension: full and fluffy, with visible spikes. If your saved photos show fluffy lashes with longer spikes poking through, this is the one. ฿1,490, color lashes +฿150.
+The bestseller. Short and long lengths alternate for maximum dimension: full and fluffy, with visible spikes. If your saved photos show fluffy lashes with longer spikes poking through, this is the one. ฿1,490, color lashes +฿150 to ฿300.
 
 ### Wet Look: wispy with a glossy, sharp finish
 
@@ -62,7 +62,7 @@ For every eye shape in detail, see the [lash style guide by eye shape](/blog/las
 | Mega Volume | ฿1,190 |
 | Wet Look | ฿1,290 |
 | Wispy Volume (full wispy) | ฿1,490 |
-| Color lashes add-on | +฿150 |
+| Color lashes add-on | +฿150 to ฿300 |
 
 Prices are for a full set. Ying always confirms the price before booking, never after.
 

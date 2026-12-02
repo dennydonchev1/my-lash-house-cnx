@@ -159,7 +159,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "How much is a lash refill?",
-          a: "Message us on WhatsApp (+66 85 474 7314) for the current refill price. Ying gives the actual price at the start of every refill, and we recommend a refill every 2 to 3 weeks.",
+          a: "A refill is priced as a share of the full set price and needs at least 30% of your lashes still in place. We also refill sets from other studios. Message us on WhatsApp (+66 85 474 7314) for your exact price; we recommend a refill every 2 to 3 weeks.",
         },
         {
           q: "Can I walk in?",
@@ -185,7 +185,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "เติมขนตาราคาเท่าไหร่",
-          a: "ทักถามราคาเติมทาง WhatsApp +66 85 474 7314 ครูหญิงแจ้งราคาจริงก่อนเริ่มทุกนัด แนะนำเติมทุก 2 ถึง 3 สัปดาห์",
+          a: "คิดเป็นเปอร์เซ็นต์จากราคาเต็ม ต้องเหลือขนตาอย่างน้อย 30% รับเติมขนตาที่ต่อจากร้านอื่นด้วย ทักถามราคาที่แน่นอนทาง WhatsApp +66 85 474 7314 แนะนำเติมทุก 2 ถึง 3 สัปดาห์",
         },
       ],
     },
@@ -228,7 +228,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "How much are wet look lash extensions in Chiang Mai?",
-          a: "Wet Look is ฿1,290 at My Lash House, with color lashes +฿150. The more dramatic Wet Barbie builds on Mega Volume. Price is confirmed before booking.",
+          a: "Wet Look is ฿1,290 at My Lash House, with color lashes +฿150 to ฿300. The more dramatic Wet Barbie builds on Mega Volume. Price is confirmed before booking.",
         },
         {
           q: "How long do wet look lashes last?",
@@ -246,7 +246,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "ต่อขนตาเวทลุค ราคาเท่าไหร่",
-          a: "Wet Look ราคา ฿1,290 ที่ My Lash House เพิ่มขนตาสี +฿150 ถ้าอยากได้ Wet Barbie จะใช้ฐาน Mega Volume ยืนยันราคาก่อนจองเสมอ",
+          a: "Wet Look ราคา ฿1,290 ที่ My Lash House เพิ่มขนตาสี +฿150 ถึง ฿300 ถ้าอยากได้ Wet Barbie จะใช้ฐาน Mega Volume ยืนยันราคาก่อนจองเสมอ",
         },
         {
           q: "ขนตา wet look อยู่ได้นานไหม",
@@ -297,7 +297,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "How much are wispy lash extensions in Chiang Mai?",
-          a: "At My Lash House: Wispy Volume ฿1,490 (the bestseller), Wet Look ฿1,290, Mega Volume ฿1,190 and Hybrid ฿990, with color lashes +฿150. Price is confirmed before booking.",
+          a: "At My Lash House: Wispy Volume ฿1,490 (the bestseller), Wet Look ฿1,290, Mega Volume ฿1,190 and Hybrid ฿990, with color lashes +฿150 to ฿300. Price is confirmed before booking.",
         },
         {
           q: "How long do wispy lash extensions last?",
@@ -315,7 +315,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "ต่อขนตาสายฝอ ราคาเท่าไหร่",
-          a: "ที่ My Lash House: Wispy Volume ฿1,490 (ขายดีที่สุด) Wet Look ฿1,290 Mega Volume ฿1,190 และ Hybrid ฿990 เพิ่มขนตาสี +฿150 ยืนยันราคาก่อนจองเสมอ",
+          a: "ที่ My Lash House: Wispy Volume ฿1,490 (ขายดีที่สุด) Wet Look ฿1,290 Mega Volume ฿1,190 และ Hybrid ฿990 เพิ่มขนตาสี +฿150 ถึง ฿300 ยืนยันราคาก่อนจองเสมอ",
         },
         {
           q: "ต่อขนตาสายฝอ อยู่ได้นานไหม",
@@ -366,7 +366,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "How much are Barbie lash extensions in Chiang Mai?",
-          a: "฿1,490 at My Lash House (Wispy Volume base), with color lashes +฿150. The price is confirmed before we start.",
+          a: "฿1,490 at My Lash House (Wispy Volume base), with color lashes +฿150 to ฿300. The price is confirmed before we start.",
         },
         {
           q: "What's the difference between Barbie and wispy lashes?",
@@ -388,7 +388,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "ต่อขนตาทรงบาร์บี้ ราคาเท่าไหร่",
-          a: "฿1,490 ที่ My Lash House (ฐาน Wispy Volume) เพิ่มขนตาสี +฿150 แจ้งราคาก่อนเริ่มทำทุกครั้ง",
+          a: "฿1,490 ที่ My Lash House (ฐาน Wispy Volume) เพิ่มขนตาสี +฿150 ถึง ฿300 แจ้งราคาก่อนเริ่มทำทุกครั้ง",
         },
         {
           q: "ขนตาทรงบาร์บี้ ต่างจากสายฝอยังไง",
@@ -630,7 +630,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "How much do natural lash extensions cost at My Lash House?",
-          a: "Classic 1:1 is ฿590, Natural Look is ฿790, Hybrid is ฿990, and Light Volume is ฿1,090. The full menu and add-ons (color lashes, lash lift, tint) are on the pricing page.",
+          a: "Classic 1:1 is ฿590, Natural Look is ฿790, Hybrid is ฿990, and Light Volume is ฿1,090. The full menu and add-ons (color lashes; lash lift and tint coming soon) are on the pricing page.",
         },
         {
           q: "Which natural style looks the most natural?",
@@ -642,7 +642,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "Do I need a lash lift or tint before getting natural extensions?",
-          a: "No, but for clients with very straight natural lashes, a lash lift before extensions can give the set a cleaner base. Ying checks lash angle and condition at consultation and recommends a lift only if it would meaningfully improve the result.",
+          a: "No. Ying checks your natural lash angle and condition at consultation and picks the curl and length that suit them, so very straight lashes still get a lifted look from the extensions themselves.",
         },
       ],
       th: [
@@ -660,7 +660,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "ต่อขนตาแบบธรรมชาติ ราคาเท่าไหร่ที่ My Lash House?",
-          a: "Classic 1:1 ฿590, Natural Look ฿790, Hybrid ฿990 และ Light Volume ฿1,090 เมนูเต็มและ add-on (ขนตาสี ดัด ย้อมขนตา) อยู่ที่หน้าราคา",
+          a: "Classic 1:1 ฿590, Natural Look ฿790, Hybrid ฿990 และ Light Volume ฿1,090 เมนูเต็มและ add-on (ขนตาสี ส่วนลิฟติ้งและย้อมขนตาเร็ว ๆ นี้) อยู่ที่หน้าราคา",
         },
         {
           q: "ทรงไหนคือธรรมชาติที่สุด?",
@@ -672,7 +672,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "ต้องดัดและย้อมขนตาก่อนต่อแบบธรรมชาติไหม?",
-          a: "ไม่ต้อง แต่สำหรับลูกค้าที่ขนตาธรรมชาติตรงมาก ลิฟติ้งขนตาก่อนต่อช่วยให้เซตมีฐานที่สะอาดขึ้น ครูหญิงเช็กมุมและสภาพขนตาในวันคุยและแนะนำลิฟติ้งเฉพาะถ้าจะช่วยให้ผลลัพธ์ดีขึ้นจริง",
+          a: "ไม่ต้อง ครูหญิงเช็กมุมและสภาพขนตาจริงในวันนัด แล้วเลือกความโค้งและความยาวให้เหมาะ ขนตาตรงมากก็ยังได้ลุคงอนจากเส้นที่ต่อเองค่ะ",
         },
       ],
     },

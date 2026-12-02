@@ -125,7 +125,7 @@ For readers who want a sense of the full menu before the consultation, all ten s
 
 [[STYLE_CARDS]]
 
-The live menu on [mylashhouse.com](/#pricing) always has the current per-style price. Add-ons available: color lashes (฿150 to 300), [lash lift and tint](/services/lash-lifting). Why prices differ between studios is covered in the [lash extension price guide](/blog/lash-extension-prices-chiang-mai). The studio also offers [nail services](/services/nails) and waxing for clients who want to combine appointments.
+The live menu on [mylashhouse.com](/#pricing) always has the current per-style price. Add-ons available: color lashes (฿150 to 300), [lash lift and tint](/services/lash-lifting) (coming soon). Why prices differ between studios is covered in the [lash extension price guide](/blog/lash-extension-prices-chiang-mai). The studio also offers [nail services](/services/nails) and waxing for clients who want to combine appointments.
 
 ## Pros and cons of choosing by eye shape (vs. picking from a trend)
 

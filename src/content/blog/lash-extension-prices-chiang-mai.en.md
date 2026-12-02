@@ -22,9 +22,9 @@ Every price below is for a full set. No hidden fees.
 |---|---|
 | Color lashes | +฿150 to ฿300 |
 | [Lower lashes](/blog/lower-lash-extensions-chiang-mai) | Included in the set price, just ask |
-| Refill | Message us on WhatsApp; Ying confirms the price before every refill |
+| Refill | A share of the full set price; at least 30% of your lashes must remain. Sets from other studios welcome |
 | Removal | Message us on WhatsApp |
-| Lash lift | Message us on WhatsApp; details on the [lash lift page](/services/lash-lifting) |
+| Lash lift | Coming soon; details on the [lash lift page](/services/lash-lifting) |
 
 Not sure which style suits you? Start with the [lash extensions by eye shape guide](/blog/lash-extensions-by-eye-shape-chiang-mai).
 
@@ -62,7 +62,7 @@ Our menu by budget:
 
 Before booking any studio, ask about four things: the refill price, the removal fee, whether color lashes cost extra, and whether lower lashes cost extra. A studio that answers all four up front is unlikely to surprise you when you pay.
 
-We recommend a refill every 2 to 3 weeks. Message us on WhatsApp for the refill price; Ying gives the actual price at the start of every refill appointment. The full timeline is in [how long do lash extensions last](/blog/how-long-do-lash-extensions-last-chiang-mai).
+We recommend a refill every 2 to 3 weeks. A refill is priced as a share of the full set price and needs at least 30% of your lashes still in place; below that, a new set is the better choice. We also refill sets done at other studios. Message us on WhatsApp for your exact price; Ying confirms it at the start of every refill appointment. The full timeline is in [how long do lash extensions last](/blog/how-long-do-lash-extensions-last-chiang-mai).
 
 ## Where to get lash extensions in Chiang Mai with clear prices
 

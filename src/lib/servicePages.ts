@@ -44,6 +44,9 @@ export type ServicePage = {
 export const LASH_LIFTING_PAGE: ServicePage = {
   slug: "lash-lifting",
   serviceType: "Lash lifting",
+  // 2026-12-02: Ying does not offer lash lifts yet (she plans to learn and add
+  // them later). The page stays as an honest "coming soon" guide: no price, no
+  // booking promise, no guarantee claim; the CTA asks people to message for news.
   // 2026-10-11: this page is the single home for the lash lifting cluster.
   // The former guide posts (/blog/lash-lifting-chiang-mai and
   // /th/blog/lifting-khon-ta-chiang-mai) were merged in here and now permanently redirect to
@@ -51,15 +54,15 @@ export const LASH_LIFTING_PAGE: ServicePage = {
   // impressions vs 6 for the posts, so the service URL kept the cluster.
   en: {
     h1: "Lash Lifting in Chiang Mai",
-    metaTitle: "Lash Lift Chiang Mai: Process, Results, Price | My Lash House",
+    metaTitle: "Lash Lift Chiang Mai (Coming Soon): Process and Results | My Lash House",
     metaDescription:
-      "Lash lift in Chiang Mai: what it is, the 7-step process, how long it lasts, honest pros and cons, and price. Certified artist, 3-day retouch guarantee.",
-    eyebrow: "Service",
+      "Lash lift in Chiang Mai: what it is, the 7-step process, how long it lasts, and honest pros and cons. Lash lifts are coming soon at My Lash House.",
+    eyebrow: "Coming soon",
     trustItems: ["No refills needed", "Lasts 6 to 8 weeks"],
     quickAnswer:
-      "A lash lift curls your natural lashes upward from the base and lasts 6 to 8 weeks with zero daily maintenance. No synthetic fans, no refill cycle, about 45 minutes in the chair. At My Lash House in San Klang, Chiang Mai, every lift comes with the same 3-day retouch guarantee as our extension sets.",
+      "A lash lift curls your natural lashes upward from the base and lasts 6 to 8 weeks with zero daily maintenance. No synthetic fans, no refill cycle, about 45 minutes in the chair. Lash lifts are coming soon at My Lash House in San Klang, Chiang Mai. Message us on WhatsApp or Instagram and we'll tell you when they open.",
     heroImage: "/images/service-wet-look.jpg",
-    heroImageAlt: "Naturally curled lashes after a lash lifting treatment at My Lash House Chiang Mai",
+    heroImageAlt: "Wet look lash extensions by My Lash House Chiang Mai",
     sections: [
       {
         heading: "What is a lash lift?",
@@ -85,10 +88,10 @@ export const LASH_LIFTING_PAGE: ServicePage = {
         heading: "What happens at your lash lift appointment?",
         paragraphs: [
           "Seven steps, about 45 minutes, eyes closed the whole time. Many clients fall asleep. That's allowed.",
-          "A patch test is available if you have a history of sensitivity to eye products. Message ahead and Ying will schedule one 48 hours before your appointment.",
+          "If you have a history of sensitivity to eye products, ask for a patch test 48 hours before any lift.",
         ],
         bullets: [
-          "Consultation: Ying checks your lash length, condition and growth angle, and tells you honestly if a lift will suit you",
+          "Consultation: the artist checks your lash length, condition and growth angle, and should tell you honestly if a lift will suit you",
           "Cleanse: an oil-free prep so the solution takes evenly",
           "Shield placement: a silicone pad sized to your lash length",
           "Combing: lashes set into the shape they'll hold",
@@ -106,7 +109,7 @@ export const LASH_LIFTING_PAGE: ServicePage = {
       },
       {
         heading: "What are the benefits of a lash lift?",
-        paragraphs: ["The reasons clients come back every two months:"],
+        paragraphs: ["Why people choose a lift:"],
         bullets: [
           "No commitment: one appointment, 6 to 8 weeks of results",
           "Zero daily maintenance after the first 24 hours",
@@ -132,13 +135,13 @@ export const LASH_LIFTING_PAGE: ServicePage = {
         heading: "Who is a lash lift right for?",
         paragraphs: [
           "Naturally long but straight lashes get the most dramatic result. A lift also suits anyone who wants zero daily maintenance, travelers who want 6 to 8 worry-free weeks, first-timers testing the waters before extensions, and clients whose eyes have reacted to extension glue before. Many pregnant clients choose a lift to avoid extension adhesive; check with your doctor first.",
-          "Very short or brittle lashes may not lift dramatically. Ying will tell you honestly at consultation, before anything is applied.",
+          "Very short or brittle lashes may not lift dramatically. A good artist tells you this at consultation, before anything is applied.",
         ],
       },
       {
         heading: "Lash lift, lash perm, keratin lift: are they the same?",
         paragraphs: [
-          "Yes, mostly. Lash perm is the older name for the same idea. A keratin lift is a lash lift that uses keratin-based solutions and usually ends with a conditioning step, which is how we do every lift at the studio.",
+          "Yes, mostly. Lash perm is the older name for the same idea. A keratin lift is a lash lift that uses keratin-based solutions and usually ends with a conditioning step.",
         ],
       },
       {
@@ -148,21 +151,15 @@ export const LASH_LIFTING_PAGE: ServicePage = {
           "First week: keep oil-based skincare off the lash line; it won't dissolve a lift but it can soften the curl. After that, gentle cleansing with a water-based cleanser is all they need.",
         ],
       },
-      {
-        heading: "The 3-day retouch guarantee applies here too",
-        paragraphs: [
-          "If the curl takes unevenly or one eye lifts less than the other in the first three days, message us with photos and we re-lift the affected area free. Same policy as our extension sets, because the standard shouldn't change by service. It doesn't cover issues caused by water in the first 24 hours, oil on the lash line, or sleeping face-down.",
-        ],
-      },
     ],
-    optionsHeading: "Lash lift options and price",
+    optionsHeading: "Lash lift options (coming soon)",
     options: [
       { name: "Lash lift", note: "The curl, nothing else" },
       { name: "Lash lift + tint", note: "Curl plus a mascara-depth tint" },
       { name: "Lash lift + tint + conditioning", note: "The full treatment with a strengthening finish" },
     ],
     pricingNote:
-      "Lifting sits in the lower-mid tier of our menu, below most extension sets. Message us on WhatsApp or Instagram for the current price of each option. Price is always confirmed before booking, never after.",
+      "Lash lifts aren't on our menu yet. Message us on WhatsApp or Instagram and we'll tell you as soon as they open. The price is always confirmed before you book.",
     faqHeading: "Lash lifting questions",
     faq: [
       {
@@ -183,11 +180,11 @@ export const LASH_LIFTING_PAGE: ServicePage = {
       },
       {
         q: "Where can I get a lash lift in Chiang Mai?",
-        a: "My Lash House is in San Klang, San Kamphaeng, near Payap University and about 10 minutes from the Chiang Mai city centre. Open daily 10:00 to 19:00, by appointment only.",
+        a: "Lash lifts are coming soon at My Lash House in San Klang, San Kamphaeng, near Payap University and about 10 minutes from the Chiang Mai city centre. Message us on WhatsApp or Instagram to hear when they open, or ask about a natural extension set in the meantime.",
       },
     ],
-    ctaHeading: "Book your lash lift",
-    ctaText: "Message us on WhatsApp or Instagram with the option you want and your preferred day. Ying confirms the price and slot personally.",
+    ctaHeading: "Lash lifts are coming soon",
+    ctaText: "Message us on WhatsApp or Instagram and we'll tell you as soon as lash lifts open. Want the wide-eyed look now? Ask about a natural extension set.",
     relatedLinks: [
       { label: "Eyelash extensions in Chiang Mai", href: "/" },
       { label: "Natural lash extensions, if you want more than a lift", href: "/blog/natural-lash-extensions-chiang-mai" },
@@ -196,15 +193,15 @@ export const LASH_LIFTING_PAGE: ServicePage = {
   },
   th: {
     h1: "ลิฟติ้งขนตา คืออะไร อยู่ได้นานไหม เหมาะกับใคร",
-    metaTitle: "ลิฟติ้งขนตา คืออะไร ข้อเสีย อยู่ได้นานไหม ราคา | My Lash House",
+    metaTitle: "ลิฟติ้งขนตา คืออะไร ข้อเสีย อยู่ได้นานไหม | My Lash House",
     metaDescription:
-      "ลิฟติ้งขนตา คือการดัดขนตาจริงให้งอนนาน 6 ถึง 8 สัปดาห์ ไม่ต้องต่อ ขั้นตอน ข้อดี ข้อเสีย วิธีดูแล และราคา รับประกันรีทัช 3 วัน ที่ My Lash House เชียงใหม่",
-    eyebrow: "บริการ",
+      "ลิฟติ้งขนตา คือการดัดขนตาจริงให้งอนนาน 6 ถึง 8 สัปดาห์ ไม่ต้องต่อ ขั้นตอน ข้อดี ข้อเสีย วิธีดูแล เร็ว ๆ นี้ที่ My Lash House เชียงใหม่",
+    eyebrow: "เร็ว ๆ นี้",
     trustItems: ["ไม่ต้องเติม", "อยู่ได้ 6 ถึง 8 สัปดาห์"],
     quickAnswer:
-      "ลิฟติ้งขนตา คือการดัดขนตาจริงให้งอนขึ้นจากโคน อยู่ได้ 6 ถึง 8 สัปดาห์โดยไม่ต้องดูแลรายวัน ไม่มีแฟนสังเคราะห์ ไม่มีรอบเติม ใช้เวลาประมาณ 45 นาที ที่ My Lash House สันกลาง เชียงใหม่ ทุกลิฟติ้งมีรับประกันรีทัช 3 วันเหมือนเซตต่อขนตา",
+      "ลิฟติ้งขนตา คือการดัดขนตาจริงให้งอนขึ้นจากโคน อยู่ได้ 6 ถึง 8 สัปดาห์โดยไม่ต้องดูแลรายวัน ไม่มีแฟนสังเคราะห์ ไม่มีรอบเติม ใช้เวลาประมาณ 45 นาที ลิฟติ้งขนตาที่ My Lash House สันกลาง เชียงใหม่ จะเปิดเร็ว ๆ นี้ ทักไอจีหรือ WhatsApp ไว้ แล้วเราจะแจ้งเมื่อเปิดค่ะ",
     heroImage: "/images/service-wet-look.jpg",
-    heroImageAlt: "ขนตางอนธรรมชาติหลังทำลิฟติ้งขนตาที่ My Lash House เชียงใหม่",
+    heroImageAlt: "ต่อขนตาทรง Wet Look โดย My Lash House เชียงใหม่",
     sections: [
       {
         heading: "ลิฟติ้งขนตา คืออะไร",
@@ -228,10 +225,10 @@ export const LASH_LIFTING_PAGE: ServicePage = {
         heading: "ขั้นตอนลิฟติ้งขนตา ใช้เวลานานไหม",
         paragraphs: [
           "7 ขั้นตอน ประมาณ 45 นาที หลับตาตลอด ลูกค้าหลายคนหลับไปเลย อนุญาตค่ะ",
-          "ใครเคยแพ้ผลิตภัณฑ์รอบดวงตา ทักมาก่อนวันนัดได้เลย ครูหญิงนัด patch test ให้ล่วงหน้า 48 ชั่วโมง",
+          "ใครเคยแพ้ผลิตภัณฑ์รอบดวงตา ควรขอทำ patch test ล่วงหน้า 48 ชั่วโมงก่อนลิฟติ้งทุกครั้ง",
         ],
         bullets: [
-          "ปรึกษา: ครูหญิงเช็กความยาว สภาพ และมุมการขึ้นของขนตา แล้วบอกตรง ๆ ว่าลิฟติ้งเหมาะกับคุณไหม",
+          "ปรึกษา: ช่างเช็กความยาว สภาพ และมุมการขึ้นของขนตา และควรบอกตรง ๆ ว่าลิฟติ้งเหมาะกับคุณไหม",
           "ทำความสะอาด: เตรียมผิวแบบไร้น้ำมันให้น้ำยาจับสม่ำเสมอ",
           "วางแผ่นซิลิโคน: เลือกขนาดให้พอดีกับความยาวขนตา",
           "หวีจัดทรง: ขนตาถูกจัดเข้ารูปที่จะคงอยู่",
@@ -249,7 +246,7 @@ export const LASH_LIFTING_PAGE: ServicePage = {
       },
       {
         heading: "ลิฟติ้งขนตา ดีไหม",
-        paragraphs: ["เหตุผลที่ลูกค้ากลับมาทำทุกสองเดือน"],
+        paragraphs: ["ทำไมหลายคนเลือกลิฟติ้ง"],
         bullets: [
           "ไม่ผูกมัด นัดเดียวสวยได้ 6 ถึง 8 สัปดาห์",
           "หลัง 24 ชั่วโมงแรกแทบไม่ต้องดูแลอะไรเลย",
@@ -273,13 +270,13 @@ export const LASH_LIFTING_PAGE: ServicePage = {
         heading: "ลิฟติ้งขนตา เหมาะกับใคร",
         paragraphs: [
           "ขนตายาวธรรมชาติแต่ตรงได้ผลเด่นที่สุด และเหมาะกับคนที่ไม่อยากดูแลรายวัน สายเที่ยวที่อยากสบาย 6 ถึง 8 สัปดาห์ มือใหม่ที่อยากลองก่อนต่อขนตา และคนที่ตาเคยแพ้กาวต่อขนตา คุณแม่ตั้งครรภ์หลายคนเลือกลิฟติ้งเพื่อเลี่ยงกาว แต่ควรปรึกษาแพทย์ก่อน",
-          "ขนตาสั้นมากหรือเปราะอาจลิฟติ้งไม่เด่น ครูหญิงบอกตรง ๆ ตอนปรึกษา ก่อนเริ่มทำอะไรทั้งนั้น",
+          "ขนตาสั้นมากหรือเปราะอาจลิฟติ้งไม่เด่น ช่างที่ดีจะบอกตรง ๆ ตอนปรึกษา ก่อนเริ่มทำอะไรทั้งนั้น",
         ],
       },
       {
         heading: "ดัดขนตาถาวร ลิฟขนตา ลิปติ้งขนตา คืออันเดียวกันไหม",
         paragraphs: [
-          "ใช่ค่ะ คืออันเดียวกัน ลิฟขนตาและลิปติ้งขนตาเป็นคำที่คนพิมพ์ค้นหากันบ่อย ส่วนดัดขนตาถาวรเป็นชื่อเรียกแบบเดิม ถึงจะเรียกว่าถาวร แต่ความโค้งอยู่ได้ 6 ถึง 8 สัปดาห์ตามรอบการผลัดของขนตา ไม่ได้อยู่ตลอดไป ที่ร้านใช้น้ำยาเคราตินและจบด้วยขั้นตอนบำรุงทุกครั้ง",
+          "ใช่ค่ะ คืออันเดียวกัน ลิฟขนตาและลิปติ้งขนตาเป็นคำที่คนพิมพ์ค้นหากันบ่อย ส่วนดัดขนตาถาวรเป็นชื่อเรียกแบบเดิม ถึงจะเรียกว่าถาวร แต่ความโค้งอยู่ได้ 6 ถึง 8 สัปดาห์ตามรอบการผลัดของขนตา ไม่ได้อยู่ตลอดไป",
         ],
       },
       {
@@ -289,21 +286,15 @@ export const LASH_LIFTING_PAGE: ServicePage = {
           "สัปดาห์แรก: เลี่ยงสกินแคร์ที่มีน้ำมันตรงขอบขนตา น้ำมันไม่ทำให้ลิฟติ้งหลุด แต่ทำให้ความโค้งนุ่มลงได้ หลังจากนั้นล้างเบา ๆ ด้วยคลีนเซอร์สูตรน้ำก็พอ",
         ],
       },
-      {
-        heading: "รับประกันรีทัช 3 วัน ใช้กับลิฟติ้งด้วย",
-        paragraphs: [
-          "ถ้าความโค้งขึ้นไม่สม่ำเสมอ หรือตาข้างหนึ่งงอนน้อยกว่าอีกข้างใน 3 วันแรก ส่งรูปทักมา เราลิฟติ้งซ้ำบริเวณนั้นให้ฟรี นโยบายเดียวกับเซตต่อขนตา เพราะมาตรฐานไม่ควรเปลี่ยนตามบริการ ไม่ครอบคลุมกรณีโดนน้ำใน 24 ชั่วโมงแรก ทาน้ำมันที่ขอบขนตา หรือนอนคว่ำ",
-        ],
-      },
     ],
-    optionsHeading: "ลิฟติ้งขนตา ราคาและตัวเลือก",
+    optionsHeading: "ลิฟติ้งขนตา ตัวเลือก (เร็ว ๆ นี้)",
     options: [
       { name: "ลิฟติ้งขนตา", note: "ดัดความโค้งอย่างเดียว" },
       { name: "ลิฟติ้ง + ย้อมสี", note: "ความโค้งพร้อมสีเข้มระดับมาสคาร่า" },
       { name: "ลิฟติ้ง + ย้อมสี + บำรุง", note: "ครบทุกขั้นตอนพร้อมทรีตเมนต์เสริมแรง" },
     ],
     pricingNote:
-      "ลิฟติ้งอยู่ในระดับราคาต่ำถึงกลางของเมนู ต่ำกว่าเซตต่อขนตาส่วนใหญ่ ทักไอจีหรือ WhatsApp เพื่อขอราคาปัจจุบันของแต่ละแบบ เรายืนยันราคาก่อนจองเสมอ",
+      "ลิฟติ้งขนตายังไม่มีในเมนูตอนนี้ ทักไอจีหรือ WhatsApp ไว้ แล้วเราจะแจ้งทันทีที่เปิด ราคายืนยันก่อนจองเสมอ",
     faqHeading: "คำถามเรื่องลิฟติ้งขนตา",
     faq: [
       {
@@ -324,11 +315,11 @@ export const LASH_LIFTING_PAGE: ServicePage = {
       },
       {
         q: "ลิฟติ้งขนตา เชียงใหม่ ทำที่ไหนดี",
-        a: "My Lash House อยู่สันกลาง สันกำแพง ใกล้ ม.พายัพ ห่างตัวเมืองเชียงใหม่ประมาณ 10 นาที เปิดทุกวัน 10:00 ถึง 19:00 รับเฉพาะลูกค้าที่จองคิวล่วงหน้า",
+        a: "ลิฟติ้งขนตาที่ My Lash House (สันกลาง สันกำแพง ใกล้ ม.พายัพ ห่างตัวเมืองเชียงใหม่ประมาณ 10 นาที) จะเปิดเร็ว ๆ นี้ ทักไอจีหรือ WhatsApp ไว้ แล้วเราจะแจ้งเมื่อเปิด ระหว่างนี้ถ้าอยากได้ลุคตาโตแบบธรรมชาติ ถามเรื่องต่อขนตาแบบธรรมชาติได้เลยค่ะ",
       },
     ],
-    ctaHeading: "จองลิฟติ้งขนตา",
-    ctaText: "ทักไอจีหรือ WhatsApp พร้อมตัวเลือกที่ต้องการและวันที่สะดวก ครูหญิงยืนยันราคาและคิวให้เอง",
+    ctaHeading: "ลิฟติ้งขนตา เร็ว ๆ นี้",
+    ctaText: "ทักไอจีหรือ WhatsApp ไว้ แล้วเราจะแจ้งทันทีที่ลิฟติ้งเปิด อยากได้ลุคตาโตตอนนี้เลย ถามเรื่องต่อขนตาแบบธรรมชาติได้ค่ะ",
     relatedLinks: [
       { label: "ต่อขนตา เชียงใหม่ ที่ไหนดี เทียบ 4 ร้าน", href: "/th/blog/tor-khon-ta-chiang-mai-tee-nai-dee" },
       { label: "ต่อขนตาแบบธรรมชาติ ถ้าอยากได้มากกว่าลิฟติ้ง", href: "/th/blog/tor-khon-ta-baeb-thammachat" },

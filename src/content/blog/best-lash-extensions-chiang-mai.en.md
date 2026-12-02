@@ -51,7 +51,7 @@ English and Thai are both fully supported, written and spoken, and booking works
 - English and Thai, written and spoken
 - Two booking channels: Instagram DM and WhatsApp
 - Published prices across the full menu, with lower lashes included at no extra charge
-- Full lash menu: classic, [natural](/blog/natural-lash-extensions-chiang-mai), hybrid, volume, mega volume, [wet look](/blog/wet-look-lash-extensions-chiang-mai), [wispy](/blog/wispy-lash-extensions-chiang-mai), plus [lash lifting](/services/lash-lifting)
+- Full lash menu: classic, [natural](/blog/natural-lash-extensions-chiang-mai), hybrid, volume, mega volume, [wet look](/blog/wet-look-lash-extensions-chiang-mai), [wispy](/blog/wispy-lash-extensions-chiang-mai), with [lash lifts coming soon](/services/lash-lifting)
 - Add-on services: nails and waxing
 - Lash artist training course
 - Open 7 days a week, 10:00 to 19:00
@@ -162,14 +162,14 @@ The honest take: lash extensions are worth it if you can budget for the upkeep (
 
 ### Where can I get lash lifting (ลิฟติ้งขนตา) in Chiang Mai?
 
-All four studios in this guide offer lash lifting alongside extensions:
+Three of the four studios in this guide offer lash lifting now; at My Lash House it is coming soon:
 
-- **My Lash House (#1):** lash lifting in the same private studio. Details on the [lash lift page](/services/lash-lifting).
+- **My Lash House (#1):** lash lifts coming soon. Details on the [lash lift page](/services/lash-lifting).
 - **Somsasi (#2):** lash and brow lifts, alongside extensions and nails.
 - **Eye to Eye Nimman (#3):** lash lift and tint alongside extensions.
 - **Lash Berries (#4):** lash lift and tint alongside extensions.
 
-If you're searching specifically for `ลิฟติ้งขนตา เชียงใหม่ ที่ไหนดี`, the order in this guide is My Lash House, then Somsasi, then Eye to Eye. Salons inside the big malls also offer lifts, but they aren't specialist lash studios.
+If you're searching specifically for `ลิฟติ้งขนตา เชียงใหม่ ที่ไหนดี`, Somsasi, Eye to Eye Nimman and Lash Berries offer lifts today; My Lash House is adding them soon. Salons inside the big malls also offer lifts, but they aren't specialist lash studios.
 
 ### Where can I get lash extensions near Payap University?
 

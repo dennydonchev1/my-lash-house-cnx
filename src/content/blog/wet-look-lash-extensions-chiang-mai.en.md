@@ -61,7 +61,7 @@ A dense Mega Volume base with the glossy finish and a lifted cat-eye corner. The
 | Wet Look | ฿1,290 |
 | Mega Volume (the Wet Barbie base) | ฿1,190 |
 | Wispy Volume (for fluffy wispy instead) | ฿1,490 |
-| Color lashes add-on | +฿150 |
+| Color lashes add-on | +฿150 to ฿300 |
 
 Prices are for a full set. Ying always confirms the price before booking.
 

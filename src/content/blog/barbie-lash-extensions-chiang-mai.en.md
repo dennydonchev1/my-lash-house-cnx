@@ -6,7 +6,7 @@ Full, fluffy, long, with a lifted outer corner. Barbie lashes are a look you wea
 
 ## The short answer
 
-At My Lash House, Barbie lashes are built on our Wispy Volume set with extra flair: fuller and fluffier at the base, longer lifted outer corners, and optional pink accent lashes. The set is **฿1,490** (color lashes +฿150), takes about 2 hours, uses 100% handmade fans and comes with our 3-day retouch guarantee. Want it softer or bolder? Ying adjusts every set to your eyes.
+At My Lash House, Barbie lashes are built on our Wispy Volume set with extra flair: fuller and fluffier at the base, longer lifted outer corners, and optional pink accent lashes. The set is **฿1,490** (color lashes +฿150 to ฿300), takes about 2 hours, uses 100% handmade fans and comes with our 3-day retouch guarantee. Want it softer or bolder? Ying adjusts every set to your eyes.
 
 ## What are Barbie lash extensions?
 
@@ -48,7 +48,7 @@ If your workplace calls for something quieter, wear [natural lash extensions](/b
 | Set | Price |
 |---|---|
 | Barbie (Wispy Volume base) | ฿1,490 |
-| Color lashes | +฿150 |
+| Color lashes | +฿150 to ฿300 |
 
 Want a glossier version? See Wet Barbie in the [wet look lash extensions guide](/blog/wet-look-lash-extensions-chiang-mai). Every price is confirmed before we start, with no surprises.
 

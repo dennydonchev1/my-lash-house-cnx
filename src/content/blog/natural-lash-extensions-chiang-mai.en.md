@@ -71,7 +71,7 @@ Across the studio menu, the natural family sits in the lower price tier. Pricing
 | Hybrid | 2 / 5 | ฿990 |
 | Light Volume | 2 / 5 | ฿1,090 |
 
-Add-on services available: color lashes (฿150 to ฿300), [lash lift and tint](/services/lash-lifting). The studio also offers [nails](/services/nails) and waxing for clients who want to combine appointments.
+Add-on services available: color lashes (฿150 to ฿300), [lash lift and tint](/services/lash-lifting) (coming soon). The studio also offers [nails](/services/nails) and waxing for clients who want to combine appointments.
 
 ## How natural differs from Volume and Mega Volume
 
