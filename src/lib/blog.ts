@@ -72,6 +72,51 @@ export const PERSON_YING_SCHEMA = {
 // until it is live, then merge the next.
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "lash-extension-appointment-time-chiang-mai",
+    slugTh: "tor-khon-ta-chai-wela-nan-mai",
+    title: {
+      en: "How Long Does a Lash Extension Appointment Take? Chiang Mai Guide (2026)",
+      th: "ต่อขนตาใช้เวลานานไหม กี่ชั่วโมง ขั้นตอนมีอะไรบ้าง (2026)",
+    },
+    metaTitle: {
+      en: "Lash Extension Appointment Time Chiang Mai (2026) | My Lash House",
+      th: "ต่อขนตาใช้เวลานานไหม กี่ชั่วโมง ขั้นตอนการต่อ | My Lash House",
+    },
+    category: { en: "First-Timer Guide", th: "คู่มือมือใหม่" },
+    dek: {
+      en: "About 1.5 to 2.5 hours for a full set. Where the time goes, step by step, and how to plan your day around it.",
+      th: "เซตเต็มประมาณ 1.5 ถึง 2.5 ชั่วโมง เวลาหมดไปกับอะไรบ้าง ทีละขั้นตอน และควรเผื่อเวลายังไง",
+    },
+    description: {
+      en: "How long a lash extension appointment takes in Chiang Mai: about 1.5 to 2.5 hours for a full set, less for a refill, the steps, and how to prepare.",
+      th: "ต่อขนตาใช้เวลานานไหม เซตเต็มประมาณ 1.5 ถึง 2.5 ชั่วโมง เติมขนตาใช้เวลาน้อยกว่า ขั้นตอนการต่อมีอะไรบ้าง และเตรียมตัวยังไงก่อนไปร้าน",
+    },
+    publishedAt: "2026-12-05",
+    updatedAt: "2026-12-05",
+    author: "Ying",
+    heroImage: "/images/studio/my-lash-house-studio-interior-chiang-mai.webp",
+    heroImageAlt: {
+      en: "Inside My Lash House studio in Chiang Mai: the lash beds where you lie back for your appointment",
+      th: "ภายในร้านต่อขนตา My Lash House เชียงใหม่ เตียงที่ลูกค้านอนระหว่างต่อขนตา",
+    },
+    readingMinutes: 4,
+    tags: ["lash extension appointment time", "how long do lash extensions take", "ต่อขนตาใช้เวลานานไหม", "ต่อขนตากี่ชั่วโมง", "วิธีต่อขนตา", "chiang mai"],
+    faq: {
+      en: [
+        { q: "How long does a lash extension appointment take?", a: "About 1.5 to 2.5 hours for a full set. Light styles like classic 1:1 sit at the shorter end; volume and wispy sets with handmade fans sit at the longer end. Ying confirms the timing before she starts." },
+        { q: "How many minutes does a full set take?", a: "Roughly 90 to 150 minutes. A refill takes less. A full set finished in 30 to 45 minutes usually means fewer lashes or pre-made clusters." },
+        { q: "What are the steps of a lash extension appointment?", a: "Consultation, cleansing, under-eye pads, mapping, application one lash at a time, a final check and brush, then aftercare advice. The application is most of the appointment." },
+        { q: "How long does a lash refill take?", a: "Less than a full set, because only the gaps are filled. At My Lash House a refill is priced as a share of the full set, needs at least 30% of your lashes in place, and sets from other studios are welcome." },
+      ],
+      th: [
+        { q: "ต่อขนตาใช้เวลานานไหม", a: "เซตเต็มใช้เวลาประมาณ 1.5 ถึง 2.5 ชั่วโมง ทรงเบาอย่างคลาสสิกเส้นต่อเส้นอยู่ฝั่งสั้น วอลลุ่มและสายฝอที่ใช้แฟนทำมืออยู่ฝั่งยาว ครูหญิงยืนยันเวลาก่อนเริ่มทุกครั้ง" },
+        { q: "ต่อขนตากี่ชั่วโมง กี่นาที", a: "ประมาณ 1.5 ถึง 2.5 ชั่วโมง หรือ 90 ถึง 150 นาทีสำหรับเซตเต็ม เติมขนตาใช้เวลาน้อยกว่านั้น เซตเต็มที่เสร็จใน 30 ถึง 45 นาที มักหมายถึงจำนวนเส้นน้อยกว่าหรือใช้ช่อสำเร็จรูป" },
+        { q: "ขั้นตอนการต่อขนตามีอะไรบ้าง", a: "คุยและเลือกทรง ทำความสะอาดขนตา แปะแผ่นใต้ตา วางทรง ต่อทีละเส้น เช็กและแปรงให้เข้าทรง แล้วฟังวิธีดูแลหลังต่อ ช่วงต่อทีละเส้นใช้เวลามากที่สุด" },
+        { q: "เติมขนตาใช้เวลานานไหม", a: "น้อยกว่าเซตเต็ม เพราะเติมเฉพาะช่องที่หลุด ที่ My Lash House ค่าเติมคิดเป็นเปอร์เซ็นต์จากราคาเต็ม ต้องเหลือขนตาอย่างน้อย 30% และรับเติมเซตจากร้านอื่น" },
+      ],
+    },
+  },
+  {
     slug: "y-lash-extensions-chiang-mai",
     slugTh: "tor-khon-ta-kaen-y",
     title: {
@@ -990,7 +1035,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "How long does a first lash extension appointment take?",
-          a: "Anywhere from 1 hour to 2.5 hours, depending on the style you pick and the mapping. Lighter styles like Classic 1:1 or Light Volume sit at the shorter end; Mega Volume and detailed cat-eye or doll-eye mapping sit at the longer end. Ying confirms the timing at the start of every appointment, after the quick consultation, so you know exactly how long to plan for before any extensions are applied.",
+          a: "About 1.5 to 2.5 hours, depending on the style you pick and the mapping. Lighter styles like Classic 1:1 or Light Volume sit at the shorter end; Mega Volume and detailed cat-eye or doll-eye mapping sit at the longer end. Ying confirms the timing at the start of every appointment, after the quick consultation, so you know exactly how long to plan for before any extensions are applied.",
         },
         {
           q: "How often do I need to come back for a refill?",
@@ -1020,7 +1065,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         },
         {
           q: "นัดต่อขนตาครั้งแรกใช้เวลานานแค่ไหน",
-          a: "ใช้เวลาประมาณ 1 ถึง 2.5 ชั่วโมง ขึ้นอยู่กับทรงที่เลือกและรูปแบบการ mapping ทรงเบา ๆ อย่าง Classic 1:1 หรือ Light Volume จะอยู่ฝั่งสั้น ส่วน Mega Volume หรือการ mapping แบบ cat-eye/doll-eye ละเอียดจะอยู่ฝั่งยาว ครูหญิงจะยืนยันเวลาที่ต้องใช้ตอนเริ่มนัดทุกครั้ง หลังคุยสั้น ๆ ลูกค้าจะรู้ก่อนเลยว่าใช้เวลาประมาณไหน ก่อนที่จะเริ่มต่อเส้นแรก",
+          a: "ใช้เวลาประมาณ 1.5 ถึง 2.5 ชั่วโมง ขึ้นอยู่กับทรงที่เลือกและรูปแบบการ mapping ทรงเบา ๆ อย่าง Classic 1:1 หรือ Light Volume จะอยู่ฝั่งสั้น ส่วน Mega Volume หรือการ mapping แบบ cat-eye/doll-eye ละเอียดจะอยู่ฝั่งยาว ครูหญิงจะยืนยันเวลาที่ต้องใช้ตอนเริ่มนัดทุกครั้ง หลังคุยสั้น ๆ ลูกค้าจะรู้ก่อนเลยว่าใช้เวลาประมาณไหน ก่อนที่จะเริ่มต่อเส้นแรก",
         },
         {
           q: "ต้องกลับมาเติมขนตาบ่อยแค่ไหน",

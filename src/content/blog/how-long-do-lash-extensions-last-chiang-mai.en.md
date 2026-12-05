@@ -96,7 +96,7 @@ A few small habit changes meaningfully extend retention (the full routine is in 
 
 **Touch-up appointments.** Most clients infill every 2–4 weeks. Waiting longer than 4 weeks means the technician is essentially rebuilding the set rather than refreshing it. That takes longer and costs more.
 
-**Avoid the "30–45 minute full set" trap.** A proper full set takes 1.5–2.5 hours. Studios advertising 30–45 minute volume sets almost always skip proper isolation, natural lashes get glued together, fall out together, and the set damages the real lashes underneath. The appointment duration is one of the cleanest quality signals before booking.
+**Avoid the "30–45 minute full set" trap.** A proper full set takes 1.5–2.5 hours ([what happens in that time](/blog/lash-extension-appointment-time-chiang-mai)). Studios advertising 30–45 minute volume sets almost always skip proper isolation, natural lashes get glued together, fall out together, and the set damages the real lashes underneath. The appointment duration is one of the cleanest quality signals before booking.
 
 ## Pros and cons of the 3-day retouch guarantee
 
@@ -177,6 +177,6 @@ Ready for a set that lasts? See the full menu of [lash extensions at My Lash Hou
 
 ## About the author
 
-**Ying** is a certified lash artist with 7+ years of experience and the founder of My Lash House, a private one-on-one lash studio in San Klang, Chiang Mai. She trained in classic, hybrid, volume, and mega-volume extension techniques and works exclusively with 100% handmade fans. My Lash House holds a 5.0 rating across 23 Google reviews and offers a published 3-day retouch guarantee. The studio is open 7 days a week, 10:00–19:00, works by appointment only, supports both English and Thai across all booking channels, and offers add-on beauty services (nails, waxing) and a lash artist training program.
+**Ying** is a certified lash artist with 7+ years of experience and the founder of My Lash House, a private one-on-one lash studio in San Klang, Chiang Mai. She trained in classic, hybrid, volume, and mega-volume extension techniques and works exclusively with 100% handmade fans. My Lash House holds a 5.0 rating across 24 Google reviews and offers a published 3-day retouch guarantee. The studio is open 7 days a week, 10:00–19:00, works by appointment only, supports both English and Thai across all booking channels, and offers add-on beauty services (nails, waxing) and a lash artist training program.
 
 This guide is updated quarterly to reflect new aftercare research, retention data from regular clients, and reader feedback on the 3-day retouch policy. Lash artists, beauty editors, or readers with corrections can reach the studio at [@my_lash_house.cnx](https://instagram.com/my_lash_house.cnx) or via WhatsApp +66 85 474 7314.

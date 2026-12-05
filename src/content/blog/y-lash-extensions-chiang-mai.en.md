@@ -56,4 +56,4 @@ The Thai-language version of this guide is at [/th/blog/tor-khon-ta-kaen-y](/th/
 
 **Ying** is a certified lash artist with 7+ years of experience and the founder of My Lash House, a private one-on-one lash studio in San Klang, Chiang Mai. She holds Thailand's national Eyelash Technician Level 3 qualification from TPQI.
 
-My Lash House holds a 5.0 rating across 23 Google reviews and offers a published 3-day retouch guarantee. The studio is open 7 days a week, 10:00 to 19:00, works by appointment only, and supports both English and Thai across all booking channels.
+My Lash House holds a 5.0 rating across 24 Google reviews and offers a published 3-day retouch guarantee. The studio is open 7 days a week, 10:00 to 19:00, works by appointment only, and supports both English and Thai across all booking channels.
