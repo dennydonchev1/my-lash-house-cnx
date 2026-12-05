@@ -33,7 +33,7 @@ Not sure which style suits you? Start with the [lash extensions by eye shape gui
 Most of the difference comes down to five things.
 
 1. **Handmade vs pre-made fans.** Pre-made fans come from a factory and go on fast, so the set takes less time. Handmade fans are made one at a time during your appointment, sized to each natural lash. They take longer, but the fans are lighter and fit your own lashes.
-2. **Time.** A careful full set takes about 1.5 to 2.5 hours. A "full set" finished in 30 to 45 minutes usually means fewer lashes or pre-made clusters.
+2. **Time.** A careful full set takes about 1.5 to 2.5 hours ([where the time goes](/blog/lash-extension-appointment-time-chiang-mai)). A "full set" finished in 30 to 45 minutes usually means fewer lashes or pre-made clusters.
 3. **Skill and qualifications.** A trained artist isolates every lash so your natural lashes never stick together. That is about the health of your own lashes, not just looks. Ying holds Thailand's national Eyelash Technician Level 3 qualification from TPQI ([see the certificate](/about)).
 4. **Materials.** Glue and lash fibers come in many grades. Our glue is fast-curing, so you can shower 2 hours after your appointment.
 5. **What the price includes.** Some studios charge extra for lower lashes, color, or fixes. At My Lash House, lower lashes are part of the set, and if lashes shed abnormally in the first 3 days because of the glue or the application, send us photos on Instagram and we retouch them free.
@@ -83,4 +83,4 @@ The Thai-language version of this guide is at [/th/blog/tor-khon-ta-raka-tao-rai
 
 **Ying** is a certified lash artist with 7+ years of experience and the founder of My Lash House, a private one-on-one lash studio in San Klang, Chiang Mai. She trained in classic, hybrid, volume, and mega-volume extension techniques and works exclusively with 100% handmade fans.
 
-My Lash House holds a 5.0 rating across 23 Google reviews and offers a published 3-day retouch guarantee. The studio is open 7 days a week, 10:00 to 19:00, works by appointment only, and supports both English and Thai across all booking channels.
+My Lash House holds a 5.0 rating across 24 Google reviews and offers a published 3-day retouch guarantee. The studio is open 7 days a week, 10:00 to 19:00, works by appointment only, and supports both English and Thai across all booking channels.
