@@ -563,10 +563,32 @@ export default function BlogPost({
                 // Hero is rendered above the markdown; skip any markdown image
                 // whose filename matches the post's hero image so it doesn't render twice.
                 // Inline images render as figure + italic caption.
-                img: ({ src, alt }) => {
+                img: ({ src, alt, title }) => {
                   const heroBase = post.heroImage.split("/").pop()?.replace(/\.[^.]+$/, "");
                   if (src && typeof src === "string" && heroBase && src.includes(heroBase)) {
                     return null;
+                  }
+                  // ![alt](/path "natural") keeps the photo's own shape at a
+                  // modest width: for small or tall photos (a stacked
+                  // before/after strip) that the wide crop below would cut
+                  // apart or blow up.
+                  if (title === "natural") {
+                    return (
+                      <figure className="not-prose my-10">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={src as string}
+                          alt={alt ?? ""}
+                          loading="lazy"
+                          className="mx-auto h-auto w-full max-w-sm rounded-2xl"
+                        />
+                        {alt && (
+                          <figcaption className="mt-2 text-center text-xs italic text-charcoal-light">
+                            {alt}
+                          </figcaption>
+                        )}
+                      </figure>
+                    );
                   }
                   return (
                     <figure className="not-prose my-10">
