@@ -39,7 +39,7 @@ Like any well-done set. Most people come back for a refill every 2 to 3 weeks to
 
 ## Y lashes at My Lash House
 
-Ying places every set herself in a private one-on-one studio in San Klang, San Kamphaeng, near Payap University and about 10 minutes from the city centre. Open daily, 10:00 to 19:00, by appointment only. Every set comes with a 3-day retouch guarantee.
+Like every set on our menu, Y lashes are handmade. Ying places every set herself in a private one-on-one studio in San Klang, San Kamphaeng, near Payap University and about 10 minutes from the city centre. Open daily, 10:00 to 19:00, by appointment only. Every set comes with a 3-day retouch guarantee.
 
 ## Book your Y lashes
 
