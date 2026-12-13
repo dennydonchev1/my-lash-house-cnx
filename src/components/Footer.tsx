@@ -106,7 +106,7 @@ export default function Footer({ lang = "en" }: { lang?: Lang }) {
         {/* Bottom */}
         <div className="mt-12 border-t border-white/10 pt-6">
           <p className="text-center text-xs text-white/40">
-            &copy; {new Date().getFullYear()} {BUSINESS.fullName}. {t.copyright}
+            &copy; {new Date().getFullYear()} {t.brandName}. {t.copyright}
           </p>
         </div>
       </div>

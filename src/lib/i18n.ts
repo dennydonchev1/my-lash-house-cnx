@@ -169,6 +169,7 @@ export const dict = {
       navHeading: "Navigate",
       connectHeading: "Connect",
       copyright: "All rights reserved.",
+      brandName: "My Lash House Chiang Mai",
     },
     mobileBar: {
       cta: "Book on Instagram",
@@ -339,6 +340,7 @@ export const dict = {
       navHeading: "เมนู",
       connectHeading: "ช่องทางติดต่อ",
       copyright: "สงวนลิขสิทธิ์",
+      brandName: "My Lash House ต่อขนตา เชียงใหม่",
     },
     mobileBar: {
       cta: "ทักทาง Instagram",
