@@ -125,7 +125,7 @@ export default async function RootLayout({
     "@type": "BeautySalon",
     "@id": "https://mylashhouse.com/#business",
     name: BUSINESS.fullName,
-    alternateName: ["My Lash House", "My Lash House CNX", "ต่อขนตา My Lash House"],
+    alternateName: ["My Lash House", "My Lash House ต่อขนตา เชียงใหม่", "My Lash House CNX", "ต่อขนตา My Lash House"],
     description: BUSINESS.description,
     url: "https://mylashhouse.com",
     telephone: BUSINESS.phoneTel,
