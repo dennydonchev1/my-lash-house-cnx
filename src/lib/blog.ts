@@ -137,7 +137,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       th: "ต่อขนตาแกน Y คืออะไร ต่างจากคลาสสิกและวอลลุ่มยังไง เหมาะกับใคร อยู่ได้นานไหม ที่ My Lash House เซตละ ฿590",
     },
     publishedAt: "2026-12-02",
-    updatedAt: "2026-12-02",
+    updatedAt: "2026-12-06",
     author: "Ying",
     heroImage: "/images/blog/y-lash-extensions-close-up-my-lash-house.webp",
     heroImageAlt: {
