@@ -55,7 +55,7 @@
 ทางเลือกตามงบที่ร้านเรา
 
 - **งบเริ่มต้น ฿590 ถึง ฿790** Classic 1:1 หรือ Natural Look เหมาะกับมือใหม่และสายธรรมชาติ อ่านต่อที่ [ต่อขนตาแบบธรรมชาติ](/th/blog/tor-khon-ta-baeb-thammachat)
-- **งบกลาง ฿990 ถึง ฿1,190** Hybrid, Classic Volume, Light Volume หรือ Mega Volume ฟูขึ้น มีมิติ ใส่ทำงานได้ทุกวัน
+- **งบกลาง ฿990 ถึง ฿1,190** Hybrid, Classic Volume, Light Volume หรือ Mega Volume ฟูขึ้น มีมิติ ใส่ทำงานได้ทุกวัน ดูเพิ่มที่ [ต่อขนตาวอลลุ่ม](/th/blog/tor-khon-ta-volume)
 - **งบจัดเต็ม ฿1,290 ถึง ฿1,590** Wet Look, Russian Volume, Wispy Volume หรือ Strip Lash ลุคคม ฟู ขึ้นกล้อง ดูตัวอย่างที่ [ขนตาสายฝอ](/th/blog/khon-ta-sai-for) และ [ขนตา wet look](/th/blog/khon-ta-wet-look)
 
 ## ราคาเติมขนตา และค่าใช้จ่ายที่ควรถามก่อนจอง
