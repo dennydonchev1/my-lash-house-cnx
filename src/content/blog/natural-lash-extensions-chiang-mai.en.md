@@ -86,7 +86,7 @@ The honest comparison most clients want before booking:
 | First impression | "She looks nice today" | "Did you do something to your eyes?" |
 | Photographs as | Naturally pretty | Styled |
 | Daily wear comfort | Very comfortable | Heavier; takes 1–2 days to adjust |
-| Application time | 90–120 min | 120–180 min |
+| Application time | Shorter end of 1.5 to 2.5 hours | Longer end of 1.5 to 2.5 hours |
 | Refill cadence | Every 3–4 weeks | Every 2–3 weeks |
 
 Neither category is "better." They suit different goals. The natural family wins for daily wear, work, and quiet glamour. Volume and Mega win for events, photoshoots, and clients who specifically want the lashes to be a visible feature. Compare all four in the [volume lash extensions guide](/blog/volume-lash-extensions-chiang-mai).

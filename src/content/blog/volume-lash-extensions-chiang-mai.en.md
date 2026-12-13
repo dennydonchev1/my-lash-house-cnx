@@ -31,7 +31,7 @@ Eye shape changes which one looks best on you. The full matching guide is in [la
 
 ## Who are volume lashes for?
 
-- **You want your lashes to be the feature.** Volume gives fullness you can see without mascara.
+- **You want your lashes to be the feature.** Volume gives fullness you can see every time you open your eyes.
 - **Your natural lashes are sparse.** Fans fill the gaps a single extension can't.
 - **You have photos or an event coming.** Mega and Russian Volume are made for the camera.
 - **You want fluffy, not spiky.** If you like separated spikes, look at [wispy lashes](/blog/wispy-lash-extensions-chiang-mai) or [wet look lashes](/blog/wet-look-lash-extensions-chiang-mai) instead.
