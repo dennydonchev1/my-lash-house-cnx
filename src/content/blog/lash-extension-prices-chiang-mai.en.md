@@ -55,7 +55,7 @@ Think in price per good-lash day, not price per appointment. A well-done set loo
 Our menu by budget:
 
 - **Starter, ฿590 to ฿790:** Classic 1:1 or Natural Look, great for first-timers and anyone who wants a natural result. See [natural lash extensions](/blog/natural-lash-extensions-chiang-mai).
-- **Mid-range, ฿990 to ฿1,190:** Hybrid, Classic Volume, Light Volume or Mega Volume. Fuller, with more texture, and easy to wear to work.
+- **Mid-range, ฿990 to ฿1,190:** Hybrid, Classic Volume, Light Volume or Mega Volume. Fuller, with more texture, and easy to wear to work. See [volume lash extensions](/blog/volume-lash-extensions-chiang-mai).
 - **Full glam, ฿1,290 to ฿1,590:** Wet Look, Russian Volume, Wispy Volume or Strip Lash. Sharp, fluffy and camera-ready. See [wispy lash extensions](/blog/wispy-lash-extensions-chiang-mai) and [wet look lash extensions](/blog/wet-look-lash-extensions-chiang-mai).
 
 ## Refills and other costs to ask about before you book

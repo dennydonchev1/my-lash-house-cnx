@@ -89,7 +89,7 @@ The honest comparison most clients want before booking:
 | Application time | 90–120 min | 120–180 min |
 | Refill cadence | Every 3–4 weeks | Every 2–3 weeks |
 
-Neither category is "better." They suit different goals. The natural family wins for daily wear, work, and quiet glamour. Volume and Mega win for events, photoshoots, and clients who specifically want the lashes to be a visible feature.
+Neither category is "better." They suit different goals. The natural family wins for daily wear, work, and quiet glamour. Volume and Mega win for events, photoshoots, and clients who specifically want the lashes to be a visible feature. Compare all four in the [volume lash extensions guide](/blog/volume-lash-extensions-chiang-mai).
 
 ## Can I still wear mascara with natural lash extensions?
 

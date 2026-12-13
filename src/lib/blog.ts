@@ -72,6 +72,51 @@ export const PERSON_YING_SCHEMA = {
 // until it is live, then merge the next.
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "volume-lash-extensions-chiang-mai",
+    slugTh: "tor-khon-ta-volume",
+    title: {
+      en: "Volume Lash Extensions in Chiang Mai: Styles, Prices and Who They Suit (2026)",
+      th: "ต่อขนตาวอลลุ่ม มีกี่แบบ ราคาเท่าไหร่ ขนตาทรงวอลลุ่มแบบไหนเหมาะกับคุณ (2026)",
+    },
+    metaTitle: {
+      en: "Volume Lash Extensions Chiang Mai (2026 Menu Guide) | My Lash House",
+      th: "ต่อขนตาวอลลุ่ม มีกี่แบบ ราคาเท่าไหร่ | My Lash House",
+    },
+    category: { en: "Style Guide", th: "คู่มือทรงขนตา" },
+    dek: {
+      en: "Four volume styles, four prices, one handmade fan at a time. How Classic, Light, Mega and Russian Volume differ, and which one suits you.",
+      th: "วอลลุ่ม 4 แบบ 4 ราคา แฟนทำมือทุกพัด Classic, Light, Mega และ Russian Volume ต่างกันยังไง และแบบไหนเหมาะกับคุณ",
+    },
+    description: {
+      en: "Volume lash extensions in Chiang Mai: the 4 volume styles at My Lash House (฿990 to ฿1,390), how they differ from classic and hybrid, and who each suits.",
+      th: "ต่อขนตาวอลลุ่ม มีกี่แบบ ราคาเท่าไหร่ ต่างจากคลาสสิกยังไง ที่ My Lash House มี 4 แบบ ฿990 ถึง ฿1,390 แฟนทำมือทุกพัด พร้อมวิธีเลือกให้เหมาะกับตา",
+    },
+    publishedAt: "2026-12-13",
+    updatedAt: "2026-12-13",
+    author: "Ying",
+    heroImage: "/images/service-classic-volume.jpg",
+    heroImageAlt: {
+      en: "Classic volume lash extensions by Ying at My Lash House Chiang Mai",
+      th: "ต่อขนตาทรง Classic Volume ผลงานครูหญิง My Lash House เชียงใหม่",
+    },
+    readingMinutes: 5,
+    tags: ["volume lash extensions", "volume lashes", "ต่อขนตาวอลลุ่ม", "ต่อขนตาแบบวอลลุ่ม", "ขนตาทรงวอลลุ่ม", "chiang mai"],
+    faq: {
+      en: [
+        { q: "What are volume lash extensions?", a: "A fan of several fine lashes placed on each natural lash. The lash line looks fuller and fluffier than a classic set, where each natural lash gets one extension." },
+        { q: "How much are volume lashes in Chiang Mai?", a: "At My Lash House: Classic Volume ฿990, Light Volume ฿1,090, Mega Volume ฿1,190 and Russian Volume ฿1,390. Lower lashes are included, just ask. Color lashes are +฿150 to ฿300." },
+        { q: "Which volume style should I choose?", a: "Light Volume for everyday wear, Classic Volume for refined fullness, Mega Volume for the most drama and Russian Volume for dense, luxurious fluff. Ying matches the style to your eye shape at the consultation." },
+        { q: "Are your volume fans handmade?", a: "Yes. Every fan is made by hand during your appointment, which is why a volume set sits toward the longer end of the 1.5 to 2.5 hour full-set time." },
+      ],
+      th: [
+        { q: "ต่อขนตาวอลลุ่มคืออะไร", a: "คือการต่อแฟนขนตาเส้นเล็กหลายเส้นลงบนขนตาจริงหนึ่งเส้น ขนตาดูแน่นและฟูกว่าคลาสสิก ที่ต่อขนตาหนึ่งเส้นบนขนตาจริงหนึ่งเส้น" },
+        { q: "ต่อขนตาวอลลุ่มราคาเท่าไหร่", a: "ที่ My Lash House Classic Volume ฿990, Light Volume ฿1,090, Mega Volume ฿1,190 และ Russian Volume ฿1,390 ต่อขนตาล่างรวมในราคาเซต เพิ่มขนตาสี +฿150 ถึง ฿300" },
+        { q: "ต่อขนตาแบบวอลลุ่ม แบบไหนดี", a: "ใส่ทำงานทุกวันเลือก Light Volume อยากฟูแต่เรียบหรูเลือก Classic Volume อยากจัดเต็มที่สุดเลือก Mega Volume อยากได้ฟูแน่นหรูหราเลือก Russian Volume ครูหญิงช่วยเลือกให้เข้ากับรูปตาตอนคุยก่อนต่อ" },
+        { q: "แฟนวอลลุ่มทำมือไหม", a: "ทำมือทุกพัดค่ะ ครูหญิงทำแฟนสดระหว่างนัด วอลลุ่มจึงใช้เวลาอยู่ฝั่งยาวของ 1.5 ถึง 2.5 ชั่วโมง" },
+      ],
+    },
+  },
+  {
     slug: "lash-extension-appointment-time-chiang-mai",
     slugTh: "tor-khon-ta-chai-wela-nan-mai",
     title: {
